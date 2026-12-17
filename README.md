@@ -160,6 +160,7 @@ This repository contains standard data structure and algorithm problems organize
 ## Recursion
 |  |
 | ------- |
+| [0021-merge-two-sorted-lists](https://github.com/gauravgautam2003/data-structure-and-algorithms-cpp/tree/master/0021-merge-two-sorted-lists) |
 | [0326-power-of-three](https://github.com/gauravgautam2003/data-structure-and-algorithms-cpp/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/gauravgautam2003/data-structure-and-algorithms-cpp/tree/master/0342-power-of-four) |
 | [0509-fibonacci-number](https://github.com/gauravgautam2003/data-structure-and-algorithms-cpp/tree/master/0509-fibonacci-number) |
@@ -210,4 +211,8 @@ This repository contains standard data structure and algorithm problems organize
 |  |
 | ------- |
 | [0501-find-mode-in-binary-search-tree](https://github.com/gauravgautam2003/data-structure-and-algorithms-cpp/tree/master/0501-find-mode-in-binary-search-tree) |
+## Linked List
+|  |
+| ------- |
+| [0021-merge-two-sorted-lists](https://github.com/gauravgautam2003/data-structure-and-algorithms-cpp/tree/master/0021-merge-two-sorted-lists) |
 <!---LeetCode Topics End-->
