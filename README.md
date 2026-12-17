@@ -100,6 +100,7 @@ This repository contains standard data structure and algorithm problems organize
 ## Math
 |  |
 | ------- |
+| [0007-reverse-integer](https://github.com/gauravgautam2003/data-structure-and-algorithms-cpp/tree/master/0007-reverse-integer) |
 | [0012-integer-to-roman](https://github.com/gauravgautam2003/data-structure-and-algorithms-cpp/tree/master/0012-integer-to-roman) |
 | [0070-climbing-stairs](https://github.com/gauravgautam2003/data-structure-and-algorithms-cpp/tree/master/0070-climbing-stairs) |
 | [0168-excel-sheet-column-title](https://github.com/gauravgautam2003/data-structure-and-algorithms-cpp/tree/master/0168-excel-sheet-column-title) |
