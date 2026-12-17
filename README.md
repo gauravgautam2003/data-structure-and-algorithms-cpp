@@ -192,4 +192,20 @@ This repository contains standard data structure and algorithm problems organize
 | ------- |
 | [0022-generate-parentheses](https://github.com/gauravgautam2003/data-structure-and-algorithms-cpp/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/gauravgautam2003/data-structure-and-algorithms-cpp/tree/master/0032-longest-valid-parentheses) |
+## Tree
+|  |
+| ------- |
+| [0501-find-mode-in-binary-search-tree](https://github.com/gauravgautam2003/data-structure-and-algorithms-cpp/tree/master/0501-find-mode-in-binary-search-tree) |
+## Depth-First Search
+|  |
+| ------- |
+| [0501-find-mode-in-binary-search-tree](https://github.com/gauravgautam2003/data-structure-and-algorithms-cpp/tree/master/0501-find-mode-in-binary-search-tree) |
+## Binary Search Tree
+|  |
+| ------- |
+| [0501-find-mode-in-binary-search-tree](https://github.com/gauravgautam2003/data-structure-and-algorithms-cpp/tree/master/0501-find-mode-in-binary-search-tree) |
+## Binary Tree
+|  |
+| ------- |
+| [0501-find-mode-in-binary-search-tree](https://github.com/gauravgautam2003/data-structure-and-algorithms-cpp/tree/master/0501-find-mode-in-binary-search-tree) |
 <!---LeetCode Topics End-->
