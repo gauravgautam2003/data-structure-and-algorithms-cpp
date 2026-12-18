@@ -116,6 +116,7 @@ This repository contains standard data structure and algorithm problems organize
 | [0412-fizz-buzz](https://github.com/gauravgautam2003/data-structure-and-algorithms-cpp/tree/master/0412-fizz-buzz) |
 | [0415-add-strings](https://github.com/gauravgautam2003/data-structure-and-algorithms-cpp/tree/master/0415-add-strings) |
 | [0441-arranging-coins](https://github.com/gauravgautam2003/data-structure-and-algorithms-cpp/tree/master/0441-arranging-coins) |
+| [0492-construct-the-rectangle](https://github.com/gauravgautam2003/data-structure-and-algorithms-cpp/tree/master/0492-construct-the-rectangle) |
 | [0509-fibonacci-number](https://github.com/gauravgautam2003/data-structure-and-algorithms-cpp/tree/master/0509-fibonacci-number) |
 ## Stack
 |  |
