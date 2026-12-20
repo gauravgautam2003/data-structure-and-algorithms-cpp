@@ -69,6 +69,7 @@ This repository contains standard data structure and algorithm problems organize
 | [0345-reverse-vowels-of-a-string](https://github.com/gauravgautam2003/data-structure-and-algorithms-cpp/tree/master/0345-reverse-vowels-of-a-string) |
 | [0392-is-subsequence](https://github.com/gauravgautam2003/data-structure-and-algorithms-cpp/tree/master/0392-is-subsequence) |
 | [0443-string-compression](https://github.com/gauravgautam2003/data-structure-and-algorithms-cpp/tree/master/0443-string-compression) |
+| [0557-reverse-words-in-a-string-iii](https://github.com/gauravgautam2003/data-structure-and-algorithms-cpp/tree/master/0557-reverse-words-in-a-string-iii) |
 | [0567-permutation-in-string](https://github.com/gauravgautam2003/data-structure-and-algorithms-cpp/tree/master/0567-permutation-in-string) |
 ## String
 |  |
@@ -92,6 +93,7 @@ This repository contains standard data structure and algorithm problems organize
 | [0415-add-strings](https://github.com/gauravgautam2003/data-structure-and-algorithms-cpp/tree/master/0415-add-strings) |
 | [0434-number-of-segments-in-a-string](https://github.com/gauravgautam2003/data-structure-and-algorithms-cpp/tree/master/0434-number-of-segments-in-a-string) |
 | [0443-string-compression](https://github.com/gauravgautam2003/data-structure-and-algorithms-cpp/tree/master/0443-string-compression) |
+| [0557-reverse-words-in-a-string-iii](https://github.com/gauravgautam2003/data-structure-and-algorithms-cpp/tree/master/0557-reverse-words-in-a-string-iii) |
 | [0567-permutation-in-string](https://github.com/gauravgautam2003/data-structure-and-algorithms-cpp/tree/master/0567-permutation-in-string) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/gauravgautam2003/data-structure-and-algorithms-cpp/tree/master/1910-remove-all-occurrences-of-a-substring) |
 ## String Matching
