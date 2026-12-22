@@ -103,6 +103,7 @@ This repository contains standard data structure and algorithm problems organize
 ## Math
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/gauravgautam2003/data-structure-and-algorithms-cpp/tree/master/0002-add-two-numbers) |
 | [0007-reverse-integer](https://github.com/gauravgautam2003/data-structure-and-algorithms-cpp/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/gauravgautam2003/data-structure-and-algorithms-cpp/tree/master/0009-palindrome-number) |
 | [0012-integer-to-roman](https://github.com/gauravgautam2003/data-structure-and-algorithms-cpp/tree/master/0012-integer-to-roman) |
@@ -166,6 +167,7 @@ This repository contains standard data structure and algorithm problems organize
 ## Recursion
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/gauravgautam2003/data-structure-and-algorithms-cpp/tree/master/0002-add-two-numbers) |
 | [0021-merge-two-sorted-lists](https://github.com/gauravgautam2003/data-structure-and-algorithms-cpp/tree/master/0021-merge-two-sorted-lists) |
 | [0326-power-of-three](https://github.com/gauravgautam2003/data-structure-and-algorithms-cpp/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/gauravgautam2003/data-structure-and-algorithms-cpp/tree/master/0342-power-of-four) |
@@ -220,6 +222,7 @@ This repository contains standard data structure and algorithm problems organize
 ## Linked List
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/gauravgautam2003/data-structure-and-algorithms-cpp/tree/master/0002-add-two-numbers) |
 | [0021-merge-two-sorted-lists](https://github.com/gauravgautam2003/data-structure-and-algorithms-cpp/tree/master/0021-merge-two-sorted-lists) |
 | [0141-linked-list-cycle](https://github.com/gauravgautam2003/data-structure-and-algorithms-cpp/tree/master/0141-linked-list-cycle) |
 ## Floyd's Cycle Finding Algorithm
