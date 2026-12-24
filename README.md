@@ -162,6 +162,7 @@ This repository contains standard data structure and algorithm problems organize
 ## Bit Manipulation
 |  |
 | ------- |
+| [0190-reverse-bits](https://github.com/gauravgautam2003/data-structure-and-algorithms-cpp/tree/master/0190-reverse-bits) |
 | [0342-power-of-four](https://github.com/gauravgautam2003/data-structure-and-algorithms-cpp/tree/master/0342-power-of-four) |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/gauravgautam2003/data-structure-and-algorithms-cpp/tree/master/0405-convert-a-number-to-hexadecimal) |
 ## Recursion
@@ -238,4 +239,8 @@ This repository contains standard data structure and algorithm problems organize
 | [0175-combine-two-tables](https://github.com/gauravgautam2003/data-structure-and-algorithms-cpp/tree/master/0175-combine-two-tables) |
 | [0577-employee-bonus](https://github.com/gauravgautam2003/data-structure-and-algorithms-cpp/tree/master/0577-employee-bonus) |
 | [3475-dna-pattern-recognition](https://github.com/gauravgautam2003/data-structure-and-algorithms-cpp/tree/master/3475-dna-pattern-recognition) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0190-reverse-bits](https://github.com/gauravgautam2003/data-structure-and-algorithms-cpp/tree/master/0190-reverse-bits) |
 <!---LeetCode Topics End-->
