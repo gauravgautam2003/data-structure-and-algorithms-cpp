@@ -61,6 +61,7 @@ This repository contains standard data structure and algorithm problems organize
 ## Two Pointers
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/gauravgautam2003/data-structure-and-algorithms-cpp/tree/master/0005-longest-palindromic-substring) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/gauravgautam2003/data-structure-and-algorithms-cpp/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0125-valid-palindrome](https://github.com/gauravgautam2003/data-structure-and-algorithms-cpp/tree/master/0125-valid-palindrome) |
 | [0141-linked-list-cycle](https://github.com/gauravgautam2003/data-structure-and-algorithms-cpp/tree/master/0141-linked-list-cycle) |
@@ -74,6 +75,7 @@ This repository contains standard data structure and algorithm problems organize
 ## String
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/gauravgautam2003/data-structure-and-algorithms-cpp/tree/master/0005-longest-palindromic-substring) |
 | [0006-zigzag-conversion](https://github.com/gauravgautam2003/data-structure-and-algorithms-cpp/tree/master/0006-zigzag-conversion) |
 | [0012-integer-to-roman](https://github.com/gauravgautam2003/data-structure-and-algorithms-cpp/tree/master/0012-integer-to-roman) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/gauravgautam2003/data-structure-and-algorithms-cpp/tree/master/0017-letter-combinations-of-a-phone-number) |
@@ -185,6 +187,7 @@ This repository contains standard data structure and algorithm problems organize
 ## Dynamic Programming
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/gauravgautam2003/data-structure-and-algorithms-cpp/tree/master/0005-longest-palindromic-substring) |
 | [0022-generate-parentheses](https://github.com/gauravgautam2003/data-structure-and-algorithms-cpp/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/gauravgautam2003/data-structure-and-algorithms-cpp/tree/master/0032-longest-valid-parentheses) |
 | [0070-climbing-stairs](https://github.com/gauravgautam2003/data-structure-and-algorithms-cpp/tree/master/0070-climbing-stairs) |
@@ -243,4 +246,8 @@ This repository contains standard data structure and algorithm problems organize
 |  |
 | ------- |
 | [0190-reverse-bits](https://github.com/gauravgautam2003/data-structure-and-algorithms-cpp/tree/master/0190-reverse-bits) |
+## Manacher
+|  |
+| ------- |
+| [0005-longest-palindromic-substring](https://github.com/gauravgautam2003/data-structure-and-algorithms-cpp/tree/master/0005-longest-palindromic-substring) |
 <!---LeetCode Topics End-->
