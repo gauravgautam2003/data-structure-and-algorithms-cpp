@@ -241,6 +241,7 @@ This repository contains standard data structure and algorithm problems organize
 | ------- |
 | [0175-combine-two-tables](https://github.com/gauravgautam2003/data-structure-and-algorithms-cpp/tree/master/0175-combine-two-tables) |
 | [0176-second-highest-salary](https://github.com/gauravgautam2003/data-structure-and-algorithms-cpp/tree/master/0176-second-highest-salary) |
+| [0177-nth-highest-salary](https://github.com/gauravgautam2003/data-structure-and-algorithms-cpp/tree/master/0177-nth-highest-salary) |
 | [0577-employee-bonus](https://github.com/gauravgautam2003/data-structure-and-algorithms-cpp/tree/master/0577-employee-bonus) |
 | [3475-dna-pattern-recognition](https://github.com/gauravgautam2003/data-structure-and-algorithms-cpp/tree/master/3475-dna-pattern-recognition) |
 ## Divide and Conquer
