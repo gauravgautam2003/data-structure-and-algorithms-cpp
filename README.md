@@ -232,4 +232,8 @@ This repository contains standard data structure and algorithm problems organize
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/gauravgautam2003/data-structure-and-algorithms-cpp/tree/master/0141-linked-list-cycle) |
+## Database
+|  |
+| ------- |
+| [0175-combine-two-tables](https://github.com/gauravgautam2003/data-structure-and-algorithms-cpp/tree/master/0175-combine-two-tables) |
 <!---LeetCode Topics End-->
