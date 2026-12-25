@@ -65,6 +65,7 @@ This repository contains standard data structure and algorithm problems organize
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/gauravgautam2003/data-structure-and-algorithms-cpp/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0125-valid-palindrome](https://github.com/gauravgautam2003/data-structure-and-algorithms-cpp/tree/master/0125-valid-palindrome) |
 | [0141-linked-list-cycle](https://github.com/gauravgautam2003/data-structure-and-algorithms-cpp/tree/master/0141-linked-list-cycle) |
+| [0165-compare-version-numbers](https://github.com/gauravgautam2003/data-structure-and-algorithms-cpp/tree/master/0165-compare-version-numbers) |
 | [0202-happy-number](https://github.com/gauravgautam2003/data-structure-and-algorithms-cpp/tree/master/0202-happy-number) |
 | [0344-reverse-string](https://github.com/gauravgautam2003/data-structure-and-algorithms-cpp/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/gauravgautam2003/data-structure-and-algorithms-cpp/tree/master/0345-reverse-vowels-of-a-string) |
@@ -83,6 +84,7 @@ This repository contains standard data structure and algorithm problems organize
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/gauravgautam2003/data-structure-and-algorithms-cpp/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0032-longest-valid-parentheses](https://github.com/gauravgautam2003/data-structure-and-algorithms-cpp/tree/master/0032-longest-valid-parentheses) |
 | [0125-valid-palindrome](https://github.com/gauravgautam2003/data-structure-and-algorithms-cpp/tree/master/0125-valid-palindrome) |
+| [0165-compare-version-numbers](https://github.com/gauravgautam2003/data-structure-and-algorithms-cpp/tree/master/0165-compare-version-numbers) |
 | [0168-excel-sheet-column-title](https://github.com/gauravgautam2003/data-structure-and-algorithms-cpp/tree/master/0168-excel-sheet-column-title) |
 | [0171-excel-sheet-column-number](https://github.com/gauravgautam2003/data-structure-and-algorithms-cpp/tree/master/0171-excel-sheet-column-number) |
 | [0290-word-pattern](https://github.com/gauravgautam2003/data-structure-and-algorithms-cpp/tree/master/0290-word-pattern) |
