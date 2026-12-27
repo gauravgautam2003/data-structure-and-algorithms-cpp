@@ -103,6 +103,7 @@ This repository contains standard data structure and algorithm problems organize
 | [0557-reverse-words-in-a-string-iii](https://github.com/gauravgautam2003/data-structure-and-algorithms-cpp/tree/master/0557-reverse-words-in-a-string-iii) |
 | [0567-permutation-in-string](https://github.com/gauravgautam2003/data-structure-and-algorithms-cpp/tree/master/0567-permutation-in-string) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/gauravgautam2003/data-structure-and-algorithms-cpp/tree/master/1910-remove-all-occurrences-of-a-substring) |
+| [3894-traffic-signal-color](https://github.com/gauravgautam2003/data-structure-and-algorithms-cpp/tree/master/3894-traffic-signal-color) |
 ## String Matching
 |  |
 | ------- |
@@ -129,6 +130,7 @@ This repository contains standard data structure and algorithm problems organize
 | [0492-construct-the-rectangle](https://github.com/gauravgautam2003/data-structure-and-algorithms-cpp/tree/master/0492-construct-the-rectangle) |
 | [0507-perfect-number](https://github.com/gauravgautam2003/data-structure-and-algorithms-cpp/tree/master/0507-perfect-number) |
 | [0509-fibonacci-number](https://github.com/gauravgautam2003/data-structure-and-algorithms-cpp/tree/master/0509-fibonacci-number) |
+| [3894-traffic-signal-color](https://github.com/gauravgautam2003/data-structure-and-algorithms-cpp/tree/master/3894-traffic-signal-color) |
 ## Stack
 |  |
 | ------- |
@@ -141,6 +143,7 @@ This repository contains standard data structure and algorithm problems organize
 | [0412-fizz-buzz](https://github.com/gauravgautam2003/data-structure-and-algorithms-cpp/tree/master/0412-fizz-buzz) |
 | [0415-add-strings](https://github.com/gauravgautam2003/data-structure-and-algorithms-cpp/tree/master/0415-add-strings) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/gauravgautam2003/data-structure-and-algorithms-cpp/tree/master/1910-remove-all-occurrences-of-a-substring) |
+| [3894-traffic-signal-color](https://github.com/gauravgautam2003/data-structure-and-algorithms-cpp/tree/master/3894-traffic-signal-color) |
 ## Hash Table
 |  |
 | ------- |
