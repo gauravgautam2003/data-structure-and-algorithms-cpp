@@ -66,6 +66,7 @@ This repository contains standard data structure and algorithm problems organize
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/gauravgautam2003/data-structure-and-algorithms-cpp/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0125-valid-palindrome](https://github.com/gauravgautam2003/data-structure-and-algorithms-cpp/tree/master/0125-valid-palindrome) |
 | [0141-linked-list-cycle](https://github.com/gauravgautam2003/data-structure-and-algorithms-cpp/tree/master/0141-linked-list-cycle) |
+| [0142-linked-list-cycle-ii](https://github.com/gauravgautam2003/data-structure-and-algorithms-cpp/tree/master/0142-linked-list-cycle-ii) |
 | [0160-intersection-of-two-linked-lists](https://github.com/gauravgautam2003/data-structure-and-algorithms-cpp/tree/master/0160-intersection-of-two-linked-lists) |
 | [0165-compare-version-numbers](https://github.com/gauravgautam2003/data-structure-and-algorithms-cpp/tree/master/0165-compare-version-numbers) |
 | [0202-happy-number](https://github.com/gauravgautam2003/data-structure-and-algorithms-cpp/tree/master/0202-happy-number) |
@@ -150,6 +151,7 @@ This repository contains standard data structure and algorithm problems organize
 | [0012-integer-to-roman](https://github.com/gauravgautam2003/data-structure-and-algorithms-cpp/tree/master/0012-integer-to-roman) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/gauravgautam2003/data-structure-and-algorithms-cpp/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0141-linked-list-cycle](https://github.com/gauravgautam2003/data-structure-and-algorithms-cpp/tree/master/0141-linked-list-cycle) |
+| [0142-linked-list-cycle-ii](https://github.com/gauravgautam2003/data-structure-and-algorithms-cpp/tree/master/0142-linked-list-cycle-ii) |
 | [0160-intersection-of-two-linked-lists](https://github.com/gauravgautam2003/data-structure-and-algorithms-cpp/tree/master/0160-intersection-of-two-linked-lists) |
 | [0202-happy-number](https://github.com/gauravgautam2003/data-structure-and-algorithms-cpp/tree/master/0202-happy-number) |
 | [0290-word-pattern](https://github.com/gauravgautam2003/data-structure-and-algorithms-cpp/tree/master/0290-word-pattern) |
@@ -246,6 +248,7 @@ This repository contains standard data structure and algorithm problems organize
 | [0024-swap-nodes-in-pairs](https://github.com/gauravgautam2003/data-structure-and-algorithms-cpp/tree/master/0024-swap-nodes-in-pairs) |
 | [0083-remove-duplicates-from-sorted-list](https://github.com/gauravgautam2003/data-structure-and-algorithms-cpp/tree/master/0083-remove-duplicates-from-sorted-list) |
 | [0141-linked-list-cycle](https://github.com/gauravgautam2003/data-structure-and-algorithms-cpp/tree/master/0141-linked-list-cycle) |
+| [0142-linked-list-cycle-ii](https://github.com/gauravgautam2003/data-structure-and-algorithms-cpp/tree/master/0142-linked-list-cycle-ii) |
 | [0160-intersection-of-two-linked-lists](https://github.com/gauravgautam2003/data-structure-and-algorithms-cpp/tree/master/0160-intersection-of-two-linked-lists) |
 | [0203-remove-linked-list-elements](https://github.com/gauravgautam2003/data-structure-and-algorithms-cpp/tree/master/0203-remove-linked-list-elements) |
 | [0206-reverse-linked-list](https://github.com/gauravgautam2003/data-structure-and-algorithms-cpp/tree/master/0206-reverse-linked-list) |
@@ -254,6 +257,7 @@ This repository contains standard data structure and algorithm problems organize
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/gauravgautam2003/data-structure-and-algorithms-cpp/tree/master/0141-linked-list-cycle) |
+| [0142-linked-list-cycle-ii](https://github.com/gauravgautam2003/data-structure-and-algorithms-cpp/tree/master/0142-linked-list-cycle-ii) |
 ## Database
 |  |
 | ------- |
